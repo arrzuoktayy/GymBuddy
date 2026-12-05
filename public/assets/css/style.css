@@ -1,0 +1,612 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: #333039;
+}
+
+.auth-page {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 24px;
+    background: linear-gradient(
+        135deg,
+        #fff5f8,
+        #f3d6e4
+    );
+}
+
+.auth-card {
+    width: 100%;
+    max-width: 430px;
+    padding: 35px;
+    background: white;
+    border-radius: 24px;
+    box-shadow: 0 12px 40px rgba(100, 50, 75, 0.12);
+}
+
+.logo {
+    color: #c66b94;
+    font-size: 34px;
+    text-align: center;
+    margin-bottom: 8px;
+}
+
+.slogan {
+    text-align: center;
+    color: #9b7d8c;
+    margin-bottom: 30px;
+}
+
+.auth-card h2 {
+    text-align: center;
+    margin-bottom: 8px;
+}
+
+.auth-card > p {
+    text-align: center;
+    color: #81747b;
+}
+
+.auth-card form {
+    margin-top: 25px;
+}
+
+.auth-card label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.auth-card input:not([type="hidden"]) {
+    width: 100%;
+    padding: 14px;
+    margin-bottom: 18px;
+    border: 1px solid #e8dbe2;
+    border-radius: 12px;
+    font-size: 14px;
+    outline: none;
+}
+
+.auth-card input:focus {
+    border-color: #ce7b9f;
+    box-shadow: 0 0 0 3px #fce5ef;
+}
+
+.auth-card button {
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 12px;
+    background: #ce7b9f;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.auth-card button:hover {
+    background: #b95f88;
+}
+
+.auth-link {
+    margin-top: 24px;
+    font-size: 14px;
+}
+
+.auth-link a {
+    color: #b95f88;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.error-message {
+    background: #fff0f0;
+    color: #b83d3d;
+    padding: 12px;
+    border-radius: 10px;
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+.success-message {
+    background: #e9f8ee;
+    color: #287a48;
+    padding: 12px;
+    border-radius: 10px;
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+@media (max-width: 480px) {
+    .auth-card {
+        padding: 24px;
+    }
+
+    .logo {
+        font-size: 28px;
+    }
+}
+.auth-card select,
+.auth-card textarea {
+    width: 100%;
+    padding: 14px;
+    margin-bottom: 16px;
+    border: 1px solid #e5d2df;
+    border-radius: 12px;
+    background: #fff;
+    font-size: 16px;
+    font-family: inherit;
+    color: #333;
+    box-sizing: border-box;
+}
+
+.auth-card textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+.auth-card select:focus,
+.auth-card textarea:focus {
+    outline: none;
+    border-color: #cc779e;
+}
+.listing-card {
+    background: #fff5f9;
+    border: 1px solid #edcfdf;
+    border-radius: 16px;
+    padding: 20px;
+    margin-top: 20px;
+    text-align: left;
+}
+
+.listing-card h3 {
+    color: #c56893;
+    margin-top: 0;
+    margin-bottom: 15px;
+}
+
+.listing-card p {
+    font-size: 14px;
+    color: #555;
+    margin: 8px 0;
+}
+
+.listing-card strong {
+    color: #333;
+}
+.listing-actions {
+    display: flex;
+    gap: 12px;
+    margin-top: 18px;
+    align-items: stretch;
+}
+
+.listing-actions form {
+    flex: 1;
+    margin: 0;
+}
+
+.edit-btn,
+.delete-btn {
+    flex: 1;
+    padding: 12px;
+    border: none;
+    border-radius: 10px;
+    text-align: center;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    cursor: pointer;
+    box-sizing: border-box;
+}
+
+.edit-btn {
+    background: #e9d5ff;
+    color: #7040a0;
+}
+
+.delete-btn {
+    width: 100%;
+    background: #ffe1e6;
+    color: #b83d58;
+    margin: 0;
+}
+
+.edit-btn:hover {
+    background: #dcc0fc;
+}
+
+.delete-btn:hover {
+    background: #ffc5d0;
+}
+
+.cancel-link {
+    display: block;
+    margin-top: 12px;
+    text-align: center;
+    color: #c56893;
+    text-decoration: none;
+}
+
+.listing-card {
+    overflow-wrap: anywhere;
+}
+
+/* GYMBUDDY ANA SAYFA */
+
+.home-page {
+    margin: 0;
+    padding: 0;
+    display: block;
+    background: #fff7fa;
+    color: #35303b;
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+}
+
+.home-page * {
+    box-sizing: border-box;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 7%;
+    background: white;
+    border-bottom: 1px solid #f0dce6;
+}
+
+.brand {
+    color: #c56893;
+    font-size: 28px;
+    font-weight: 800;
+    text-decoration: none;
+}
+
+.navbar nav {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.navbar nav a {
+    text-decoration: none;
+    color: #a94d78;
+    font-weight: bold;
+}
+
+.navbar .nav-button {
+    background: #c56893;
+    color: white;
+    padding: 12px 22px;
+    border-radius: 12px;
+}
+
+.hero {
+    text-align: center;
+    padding: 85px 20px;
+    background: linear-gradient(
+        135deg,
+        #fff0f6,
+        #f1d2e1
+    );
+}
+
+.hero-tag {
+    color: #b85c88;
+    font-size: 13px;
+    letter-spacing: 5px;
+    font-weight: bold;
+}
+
+.hero h1 {
+    font-size: clamp(32px, 5vw, 55px);
+    margin: 20px 0;
+    color: #733f5b;
+}
+
+.hero p {
+    color: #846b79;
+    font-size: 18px;
+    margin-bottom: 35px;
+}
+
+.hero-button {
+    display: inline-block;
+    background: #c56893;
+    color: white;
+    padding: 16px 28px;
+    border-radius: 12px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.home-container {
+    max-width: 1200px;
+    margin: 35px auto;
+    padding: 0 20px;
+}
+
+.filter-panel {
+    background: white;
+    padding: 30px;
+    border-radius: 22px;
+    box-shadow: 0 8px 30px #e8c9d94d;
+}
+
+.filter-panel h2 {
+    margin-top: 0;
+}
+
+.filter-panel p {
+    color: #8b7882;
+}
+
+.filter-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.filter-grid label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.filter-grid input,
+.filter-grid select {
+    width: 100%;
+    min-height: 48px;
+    border: 1px solid #e8d3df;
+    border-radius: 10px;
+    padding: 12px;
+    background: #fffcfd;
+    font-size: 15px;
+    color: #35303b;
+}
+
+.filter-grid button {
+    margin: 0;
+    padding: 14px;
+    background: #c56893;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.filter-grid .reset-button {
+    background: #f6e7ef;
+    color: #a75c82;
+}
+
+.results-section {
+    margin-top: 40px;
+}
+
+.results-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+}
+
+#resultCount {
+    color: #a75c82;
+    font-size: 14px;
+}
+
+.listings-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.gym-listing {
+    background: white;
+    border: 1px solid #f0dce6;
+    border-radius: 18px;
+    padding: 24px;
+    box-shadow: 0 5px 20px #e8c9d933;
+    overflow-wrap: anywhere;
+}
+
+.gym-listing h3 {
+    color: #b85c88;
+    margin-top: 0;
+}
+
+.gym-listing p {
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.demo-tag {
+    display: inline-block;
+    background: #f8e5ee;
+    color: #a75c82;
+    padding: 7px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+}
+
+.home-footer {
+    text-align: center;
+    padding: 35px;
+    color: #987788;
+}
+
+.auth-card select,
+.auth-card textarea {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #e8d3df;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    font-family: inherit;
+    font-size: 15px;
+}
+
+@media (max-width: 800px) {
+
+    .filter-grid,
+    .listings-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 550px) {
+
+    .filter-grid,
+    .listings-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+}
+
+/* GYMBUDDY HARITA EKRANI */
+
+.map-hero {
+    background: linear-gradient(
+        135deg,
+        #fff0f6,
+        #f1d2e1
+    );
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.map-hero h1 {
+    color: #733f5b;
+    font-size: 36px;
+}
+
+.map-hero p {
+    color: #846b79;
+}
+
+.map-container {
+    max-width: 1300px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+.map-filter {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    align-items: end;
+    gap: 20px;
+    padding: 25px;
+    background: white;
+    border-radius: 18px;
+}
+
+.map-filter label {
+    display: block;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+.map-filter select {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #e8d3df;
+    border-radius: 10px;
+    background: #fffcfd;
+    font-size: 15px;
+}
+
+.map-filter button,
+.gym-result-card button {
+    background: #c56893;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    padding: 14px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.map-filter button:disabled {
+    opacity: 0.6;
+    cursor: wait;
+}
+
+#durum {
+    color: #a75c82;
+    padding: 10px 0;
+}
+
+.map-layout {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 25px;
+}
+
+#map {
+    height: 550px;
+    width: 100%;
+    border-radius: 20px;
+    border: 1px solid #ead3df;
+}
+
+.gym-results {
+    background: white;
+    padding: 20px;
+    border-radius: 20px;
+    max-height: 550px;
+    overflow-y: auto;
+}
+
+.gym-results h2 {
+    color: #733f5b;
+}
+
+.gym-result-card {
+    border: 1px solid #eedce6;
+    border-radius: 14px;
+    padding: 18px;
+    margin-bottom: 15px;
+}
+
+.gym-result-card h3 {
+    color: #b85c88;
+    font-size: 17px;
+}
+
+.gym-result-card p {
+    color: #846b79;
+    font-size: 14px;
+}
+
+@media (max-width: 750px) {
+
+    .map-layout,
+    .map-filter {
+        grid-template-columns: 1fr;
+    }
+
+    #map {
+        height: 400px;
+    }
+
+}

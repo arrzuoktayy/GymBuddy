@@ -1,0 +1,10 @@
+.DS_Store
+.vscode/
+.idea/
+data/*.json
+data/*.lock
+data/*.tmp
+.env
+includes/config.php
+*.log
+!data/gyms.json

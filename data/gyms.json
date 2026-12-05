@@ -1,0 +1,51 @@
+[
+    {
+        "id": "yerel1",
+        "ad": "Örnek Fitness Merkezi",
+        "ilce": "Balçova",
+        "lat": 38.389,
+        "lon": 27.045
+    },
+    {
+        "id": "yerel2",
+        "ad": "Örnek Fitness Merkezi",
+        "ilce": "Konak",
+        "lat": 38.419,
+        "lon": 27.128
+    },
+    {
+        "id": "yerel3",
+        "ad": "Örnek Fitness Merkezi",
+        "ilce": "Bornova",
+        "lat": 38.466,
+        "lon": 27.217
+    },
+    {
+        "id": "yerel4",
+        "ad": "Örnek Fitness Merkezi",
+        "ilce": "Karşıyaka",
+        "lat": 38.455,
+        "lon": 27.115
+    },
+    {
+        "id": "yerel5",
+        "ad": "Örnek Fitness Merkezi",
+        "ilce": "Buca",
+        "lat": 38.388,
+        "lon": 27.174
+    },
+    {
+        "id": "yerel6",
+        "ad": "Örnek Fitness Merkezi",
+        "ilce": "Gaziemir",
+        "lat": 38.323,
+        "lon": 27.129
+    },
+    {
+        "id": "yerel7",
+        "ad": "Örnek Fitness Merkezi",
+        "ilce": "Karabağlar",
+        "lat": 38.380,
+        "lon": 27.127
+    }
+]
